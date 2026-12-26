@@ -1,5 +1,5 @@
 :root{--bg:#08090D;--bg2:#11131A;--card:#171A23;--purple:#8B5CF6;--cyan:#00D4FF;--muted:#9296A5;--line:rgba(255,255,255,.1)}
-html{scroll-behavior:smooth;scroll-padding-top:5rem}
+html{scroll-behavior:smooth;scroll-padding-top:5rem;overflow-x:hidden}
 body{background:var(--bg);color:#fff;font-family:Inter,sans-serif;overflow-x:hidden}
 h1,h2,h3,.brand{font-family:'Space Grotesk',sans-serif}
 a{color:var(--cyan)}
