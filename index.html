@@ -20,7 +20,7 @@
   <progress id="progress" max="100" value="10" aria-label="Loading"></progress>
   <pre id="log">&gt; page ready</pre>
 </div>
-<noscript><style>#loader{display:none}</style></noscript>
+<noscript><style> #loader{display:none} </style></noscript>
 <script>
 function step(v, msg) { progress.value = v; log.textContent += '\n> ' + msg; }
 addEventListener('load', () => { step(100, 'environment ready'); loader.classList.add('done'); });
